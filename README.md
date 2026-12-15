@@ -307,3 +307,7 @@ Bundled third-party licenses (Monaco Editor, React, etc.) are listed in
 ## License
 
 [MIT](LICENSE) © codebyNJ.
+
+## Write-up
+
+[The Hard Part of a Claude Code Audit Agent Isn't the Agent. It's the Harness](https://medium.com/@nijeesh10th/the-hard-part-of-a-claude-code-audit-agent-isnt-the-agent-it-s-the-harness-3ba94c094e3e): how myAudit is built and what it took to make its findings reliable.
